@@ -9,6 +9,10 @@ rails server
 
 localhost:3000
 
+## Login
+
+Use email address to login.
+
 $project
 ========
 
