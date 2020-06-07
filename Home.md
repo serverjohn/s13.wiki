@@ -4,6 +4,12 @@
 mysql.server start
 rails server
 ```
+## Stop rails app
+
+``` zsh
+ctrl + c
+mysql.server stop
+```
 
 ## URL
 
