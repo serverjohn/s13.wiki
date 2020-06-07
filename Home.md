@@ -1,6 +1,7 @@
 ## Start rails app
 
 ``` zsh
+mysql.server start
 rails server
 ```
 
