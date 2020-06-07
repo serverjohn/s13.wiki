@@ -1,0 +1,6 @@
+## Related information
+
+* [Ruby on Rails Upgrade Guide](https://guides.rubyonrails.org/upgrading_ruby_on_rails.html#upgrading-from-rails-4-2-to-rails-5-0)
+
+Do tests before upgrading to 5.
+
