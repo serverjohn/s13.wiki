@@ -1,3 +1,5 @@
+Testing on Rails 4.2 to help with upgrade to 5.0
+
 ## Related information
 
 * [RailsCasts - #275 How I Test](http://railscasts.com/episodes/275-how-i-test)
