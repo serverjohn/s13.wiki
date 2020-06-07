@@ -1,4 +1,12 @@
-Welcome to the s13 wiki!
+## Start rails app
+
+``` zsh
+rails server
+```
+
+## URL
+
+localhost:3000
 
 $project
 ========
